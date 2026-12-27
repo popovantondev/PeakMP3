@@ -1,5 +1,5 @@
 <!-- ppk-readme:head:start -->
-<a href="https://popovantondev.github.io/PeakMP3/index-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/header-en-dark.16cbe823.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/header-en-light.ca509943.svg" width="880" alt="PeakMP3 — Vintage controls, audio density, A/B and MP3 320 export. Windows 7 SP1 / 10 / 11 · x86 / x64, Preview 0.16.0"></picture></a>
+<a href="https://popovantondev.github.io/PeakMP3/index-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/header-en-dark.9e1ee07f.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/header-en-light.8ab2ab5a.svg" width="880" alt="PeakMP3 — Vintage controls, audio density, A/B and MP3 320 export. Windows 7 SP1 / 10 / 11 · x86 / x64, Preview 0.16.1"></picture></a>
 <!-- ppk-readme:head:end -->
 
 # PeakMP3
@@ -8,7 +8,7 @@
 
 <!-- ppk-readme:body:start -->
 <p>
-<a href="https://github.com/popovantondev/AppE/releases/tag/v2.6.0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-download-en-dark.9b5d9b8b.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-download-en-light.1191e956.svg" width="136" alt="Download"></picture></a>
+<a href="https://github.com/popovantondev/PeakMP3/releases/tag/v0.16.1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-download-en-dark.9b5d9b8b.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-download-en-light.1191e956.svg" width="136" alt="Download"></picture></a>
 <a href="https://popovantondev.github.io/PeakMP3/index-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-website-en-dark.b422382a.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-website-en-light.61bdfcd4.svg" width="120" alt="Website"></picture></a>
 <a href="https://popovantondev.github.io/PeakMP3/Guide-en.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-guide-en-dark.ae28b78e.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-guide-en-light.30d05efb.svg" width="141" alt="User guide"></picture></a>
 <a href="https://popovantondev.github.io/PeakMP3/index-en.html#demo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-demo-en-dark.c5a8f9e0.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-demo-en-light.03990d37.svg" width="171" alt="Try in browser"></picture></a>
@@ -24,16 +24,14 @@
 Vintage audio controls for Windows 7 SP1 x86 and newer Windows. Choose density, compare A/B, seek on the record and save MP3 320.
 
 <!-- public-release:start -->
-**PeakMP3 0.16.0 Preview**
+**PeakMP3 0.16.1 Preview**
 
-[Download shared installer](https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-Setup.exe) · [Guide](https://popovantondev.github.io/PeakMP3/Guide-en.html) · [Website](https://popovantondev.github.io/PeakMP3/index-en.html)
+[Download the setup](https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-Setup.exe) · [Portable ZIP](https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-Portable.zip) · [Guide](https://popovantondev.github.io/PeakMP3/Guide-en.html) · [Website](https://popovantondev.github.io/PeakMP3/index-en.html)
 <!-- public-release:end -->
 
-This is the standalone PeakMP3 0.16.0 project.
+## Download
 
-## Why the installer is in the AppE release
-
-PeakMP3 and AppE are installed together by one shared installer. It is hosted in the [AppE 2.6.0 release](https://github.com/popovantondev/AppE/releases/tag/v2.6.0), so the download button of PeakMP3 leads there too. PeakMP3 has no release of its own; the published archives are unchanged.
+PeakMP3 has its own setup and needs no other programs. [Release 0.16.1](https://github.com/popovantondev/PeakMP3/releases/tag/v0.16.1) also contains a portable ZIP without installation, checksums and the matching FFmpeg sources.
 
 The website has three licensed 24-second examples at prepared densities 0–10. It does not process visitors’ files. Music is CC BY 4.0; see [credits](music/CREDITS.md).
 

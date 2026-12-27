@@ -9,7 +9,6 @@ namespace PeakMp3Win7
         private static void Add(string key, string ru, string de, string en) { Words.Add(key, new string[] { ru, de, en }); }
         static L10n()
         {
-            Add("receivedYouTube","Добавлено из YouTube:","Von YouTube hinzugefügt:","Added from YouTube:");
             Add("queuePosition","Очередь {0} из {1}","Titel {0} von {1}","Queue {0} of {1}");
             Add("outputFolderPrompt","Куда сохранить MP3? По умолчанию — рабочий стол. Папка используется для всей очереди.","Wo sollen die MP3-Dateien gespeichert werden? Standard: Desktop. Der Ordner gilt für die gesamte Warteschlange.","Where should the MP3 files be saved? Default: Desktop. The folder applies to the whole queue.");
             Add("densityRangeHint","0–10: смесь · выше 10: лимитер\nОтрицательные: оригинал тише на это число dB","0–10: Mischung · über 10: Limiter\nNegativ: Original um diesen dB-Wert leiser","0–10: blend · above 10: limiter\nNegative: original attenuated by that many dB");

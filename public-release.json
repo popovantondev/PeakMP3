@@ -4,41 +4,34 @@
   "status": "preview",
   "assets": [
     {
-      "name": "AppE-PeakMP3-2.6.0-Preview-Setup.exe",
-      "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-Setup.exe",
-      "size": 40493075,
-      "sha256": "0866f897810e7524f49585d13370166935805a9f45381986dd90c3b3a3096be7"
+      "name": "PeakMP3-0.16.1-Setup.exe",
+      "url": "https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-Setup.exe",
+      "size": 7937180,
+      "sha256": "b97175fca7e4656645041cebc7065fda4ef2781f622f5185fbe1305a04cb6301"
     },
     {
-      "name": "AppE-PeakMP3-2.6.0-Preview-FULL.zip",
-      "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-FULL.zip",
-      "size": 82344237,
-      "sha256": "969f67a69b82ed1d2ba3905ed007a8131e2e5a232ebfeef5f978cb4e6952d5d4"
+      "name": "PeakMP3-0.16.1-Portable.zip",
+      "url": "https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-Portable.zip",
+      "size": 6603663,
+      "sha256": "4fe9f443f340944e06214b603d0d3b2462e85728579ea1d0c7b78ceb2fc7caf9"
     },
     {
-      "name": "AppE-PeakMP3-2.6.0-Preview-SOURCES.zip",
-      "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-SOURCES.zip",
-      "size": 32474299,
-      "sha256": "d1dc502d16ce77c98c96b311bf200b24a20ccbf8eed0d2af3125686876b874ea"
-    },
-    {
-      "name": "AppE-2.6.0-FFmpeg-Corresponding-Sources.zip",
-      "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-2.6.0-FFmpeg-Corresponding-Sources.zip",
-      "size": 11636071,
-      "sha256": "dd1316f340a43cf48ce6276ef80209e1aa0025ef736ed9dbac4f7ec6e0b78950"
+      "name": "PeakMP3-0.16.1-FFmpeg-Sources.zip",
+      "url": "https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-FFmpeg-Sources.zip",
+      "size": 11630305,
+      "sha256": "38380b6e13af33bc0d60df2db2385abd54f8268e6c8d1f3cb50f0047e325ebbb"
     },
     {
       "name": "SHA256SUMS.txt",
-      "url": "https://github.com/popovantondev/AppE/releases/download/v2.6.0/SHA256SUMS.txt",
-      "size": 476,
-      "sha256": "a4dc8063e98e1e1091260e20dfaf24c1f6116544d48337ac13e2c7d15b2d330e"
+      "url": "https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/SHA256SUMS.txt",
+      "size": 285,
+      "sha256": "6a182b24e2aa57599060521e33866b827bac330f5174e4c2972f1e2989455ef5"
     }
   ],
   "downloads": [
-    "AppE-PeakMP3-2.6.0-Preview-Setup.exe",
-    "AppE-PeakMP3-2.6.0-Preview-FULL.zip",
-    "AppE-PeakMP3-2.6.0-Preview-SOURCES.zip",
-    "AppE-2.6.0-FFmpeg-Corresponding-Sources.zip"
+    "PeakMP3-0.16.1-Setup.exe",
+    "PeakMP3-0.16.1-Portable.zip",
+    "PeakMP3-0.16.1-FFmpeg-Sources.zip"
   ],
   "checksums": [
     "SHA256SUMS.txt"
@@ -51,34 +44,24 @@
   "runtime_target": "Windows 7 SP1 x86, SSE2, .NET 3.5 / CLR2; configured CLR4 fallback",
   "name": "PeakMP3",
   "repo": "PeakMP3",
-  "version": "0.16.0",
-  "tag": null,
+  "version": "0.16.1",
+  "tag": "v0.16.1",
   "source_url": "https://github.com/popovantondev/PeakMP3",
-  "release_url": "https://github.com/popovantondev/AppE/releases/tag/v2.6.0",
-  "shared_distribution": {
-    "repo": "AppE",
-    "version": "2.6.0",
-    "tag": "v2.6.0",
-    "release_url": "https://github.com/popovantondev/AppE/releases/tag/v2.6.0",
-    "application_versions": {
-      "PeakMP3": "0.16.0",
-      "AppE": "2.6.0"
-    }
-  },
+  "release_url": "https://github.com/popovantondev/PeakMP3/releases/tag/v0.16.1",
   "description": {
-    "ru": "Аналоговый интерфейс, регулировка плотности звука, сравнение A/B и сохранение MP3 320. Работает с локальными аудиофайлами и AAC из AppE.",
-    "de": "Analoge Oberfläche, Audiodichte, A/B-Vergleich und MP3-320-Export. Für lokale Audiodateien und AAC aus AppE.",
-    "en": "Vintage controls, audio density, A/B comparison and MP3 320 export. Works with local audio and AAC handed over by AppE."
+    "ru": "Аналоговый интерфейс, регулировка плотности звука, сравнение A/B и сохранение MP3 320. Работает с локальными аудиофайлами AAC, MP3, WAV и FLAC.",
+    "de": "Analoge Oberfläche, Audiodichte, A/B-Vergleich und MP3-320-Export. Für lokale Audiodateien in AAC, MP3, WAV und FLAC.",
+    "en": "Vintage controls, audio density, A/B comparison and MP3 320 export. Works with local AAC, MP3, WAV and FLAC files."
   },
   "requirements": {
-    "ru": "Windows 7 SP1 x86 с SSE2 — обязательная цель; .NET Framework 3.5 / CLR2 с настроенным переходом на CLR4. Подтверждена пользователем работа на Windows 7 и 11; Windows 10 отдельно не проверена. MP3-кодирование может давать истинные пики выше 0 dBTP. Общий установщик размещён в выпуске AppE 2.6.0.",
-    "de": "Windows 7 SP1 x86 mit SSE2 ist das Ziel; .NET Framework 3.5 / CLR2 mit CLR4-Fallback. Anwender bestätigt Windows 7 und 11; Windows 10 wurde nicht separat geprüft. MP3-Kodierung kann True Peaks über 0 dBTP erzeugen. Gemeinsames Setup im Release AppE 2.6.0.",
-    "en": "Targets Windows 7 SP1 x86 with SSE2; .NET Framework 3.5 / CLR2 with CLR4 fallback. User reports Windows 7 and 11 working; Windows 10 was not separately tested. MP3 encoding may produce true peaks above 0 dBTP. Shared installer is hosted in AppE 2.6.0."
+    "ru": "Windows 7 SP1 x86 с SSE2 — обязательная цель; .NET Framework 3.5 / CLR2 с настроенным переходом на CLR4. Пользователь подтвердил работу версии 0.16.0 на Windows 7 и 11; 0.16.1 проверена только автоматически, на Windows Server 2025. MP3-кодирование может давать истинные пики выше 0 dBTP.",
+    "de": "Windows 7 SP1 x86 mit SSE2 ist das Ziel; .NET Framework 3.5 / CLR2 mit CLR4-Fallback. Anwender bestätigt Version 0.16.0 unter Windows 7 und 11; 0.16.1 wurde nur automatisch unter Windows Server 2025 geprüft. MP3-Kodierung kann True Peaks über 0 dBTP erzeugen.",
+    "en": "Targets Windows 7 SP1 x86 with SSE2; .NET Framework 3.5 / CLR2 with CLR4 fallback. User reports version 0.16.0 working on Windows 7 and 11; 0.16.1 was tested automatically on Windows Server 2025 only. MP3 encoding may produce true peaks above 0 dBTP."
   },
   "start": {
-    "ru": "Установите общий комплект и запустите PeakMP3. Перетащите аудиофайлы, выберите плотность и сравните A/B. Расширение нужно только для передачи AAC из браузера.",
-    "de": "Gemeinsames Paket installieren und PeakMP3 starten. Audiodateien hineinziehen, Dichte wählen und A/B vergleichen. Die Erweiterung wird nur für AAC aus dem Browser benötigt.",
-    "en": "Install the shared package and open PeakMP3. Drop audio files, choose density and compare A/B. The extension is only needed for browser AAC handoff."
+    "ru": "Установите PeakMP3 или распакуйте portable-ZIP. Перетащите аудиофайлы, выберите плотность и сравните A/B.",
+    "de": "PeakMP3 installieren oder das Portable-ZIP entpacken. Audiodateien hineinziehen, Dichte wählen und A/B vergleichen.",
+    "en": "Install PeakMP3 or extract the portable ZIP. Drop audio files, choose density and compare A/B."
   },
   "readmes": {
     "en": [

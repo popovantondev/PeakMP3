@@ -43,7 +43,9 @@ def speed(errors):
    if page==name and 'website/demo.js?v=' not in text:errors.append(page+': missing website/demo.js?v=')
 def main():
  d=json.loads((R/'public-release.json').read_text(encoding='utf-8'));errors=[]
- assert d['version']=='0.16.0' and d['shared_distribution']['application_versions']['PeakMP3']==d['version']
+ assert d['version']=='0.16.1' and d['tag']=='v'+d['version'] and d['release_url']==d['source_url']+'/releases/tag/'+d['tag']
+ assert {a['name'] for a in d['assets']}=={'PeakMP3-'+d['version']+x for x in ('-Setup.exe','-Portable.zip','-FFmpeg-Sources.zip')}|{'SHA256SUMS.txt'}
+ for a in d['assets']:assert a['url']==d['source_url']+'/releases/download/'+d['tag']+'/'+a['name'] and a['size']>0 and re.fullmatch('[0-9a-f]{64}',a['sha256']),a['name']
  for item in d['version_files']:
   m=re.search(item['pattern'],(R/item['path']).read_text(encoding='utf-8'));assert m and m[1]==d['version']
  titles={}
@@ -66,8 +68,9 @@ def main():
    for needle in ('assets/kit/kit.css?v='+kit,'assets/kit/kit.js?v='+kit,'assets/kit/programs.js?v='+kit,'assets/kit/kit-theme.js','class="ppk-nav-wrap"','data-ppk-open-search','data-ppk-theme','class="ppk-footer"','popovantondev/impressum.html','popovantondev/datenschutz.html','class="ppk-page peak-site"'):
     if needle not in text:errors.append(p.name+': missing '+needle)
    if 'about' in ' '.join(page.refs).lower().replace('about:blank',''):errors.append(p.name+': link to an about page')
-   # the installer lives in the AppE release; every page explains why
-   if d['release_url'] not in page.refs:errors.append(p.name+': no link to the shared release page')
+   # PeakMP3 has its own release: every page links to it and none leads to another program
+   if d['release_url'] not in page.refs:errors.append(p.name+': no link to the release page')
+   if re.search('youtube.?downloader',text,re.I):errors.append(p.name+': mentions another program')
    if page.title in titles:errors.append(p.name+': same <title> as '+titles[page.title])
    titles[page.title]=p.name
    if not page.title.strip():errors.append(p.name+': empty <title>')
@@ -76,7 +79,7 @@ def main():
     for needle in ('ppk-pill','ppk-btn-gh','ppk-bento','ppk-term','id="demo"','id="peak-demo"','id="demo-audio"','id="density-range"','Get-FileHash'):
      if needle not in text:errors.append(p.name+': missing '+needle)
   guide=(R/GUIDE[lang]).read_text(encoding='utf-8')
-  assert 'id="integration"' in guide and 'id="calibration"' in guide
+  assert 'id="calibration"' in guide
  # old address of the German landing page forwards to the root
  old=(R/'index-de.html').read_text(encoding='utf-8')
  assert 'url=index.html' in old and 'rel="canonical"' in old and '<html lang="de"' in old
@@ -102,5 +105,5 @@ def main():
  speed(errors)
  assert not any(p.name=='AGENTS.md' for p in R.rglob('*') if '.git' not in p.parts)
  if errors:raise SystemExit('\n'.join(errors))
- print('Verified PeakMP3 0.16.0, six localized pages, shared release, kit parts and 33 music/VU pairs.')
+ print('Verified PeakMP3 '+d['version']+', six localized pages, own release, kit parts and 33 music/VU pairs.')
 if __name__=='__main__':main()

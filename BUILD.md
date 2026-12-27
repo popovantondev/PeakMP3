@@ -8,7 +8,9 @@ Use Windows with Windows PowerShell and the .NET Framework C# compiler. Supply g
 
 The reference assemblies can be obtained from Microsoft’s `Microsoft.NETFramework.ReferenceAssemblies.net35` NuGet package (1.0.3), under `build/.NETFramework/v3.5`. They are build inputs, not an application runtime.
 
-Output: `PeakMP3/PeakMP3.exe`, x86 CLR2. Keep `PeakMP3.exe.config` and `ASSETS/Vintage/Runtime` beside it. Obtain the reviewed `ffmpeg.exe` and its corresponding-source/license notices from the shared 2.6.0 release, and place it beside the executable. Do not replace an existing public archive with a local build.
+Output: `PeakMP3/PeakMP3.exe`, x86 CLR2. Keep `PeakMP3.exe.config` and `ASSETS/Vintage/Runtime` beside it. Place `vendor/ffmpeg.exe` beside the executable; its license texts are in `licenses`, its sources in the release.
+
+With Inno Setup 6, `tools/package.ps1 -Compiler <ISCC.exe>` collects the files and builds the setup and the portable ZIP in `_build/dist`. `tools/smoke_test.ps1` installs that setup, runs the unit and window tests, exports MP3 files, opens the program and uninstalls it. GitHub Actions runs both on every push.
 
 Windows 7 SP1 requires the system .NET Framework 3.5/CLR2 and SSE2. CLR4 fallback is configured for modern Windows. A successful compilation does not establish clean-machine compatibility.
 

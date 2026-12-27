@@ -362,7 +362,7 @@ namespace PeakMp3Win7
         private void SetCurrent(string input)
         {
             StopPlayback(true);
-            activeFile = input; position = 0;metadataGeneration++;recordName=IncomingName(input,RecordName.Resolve(input,"",""));
+            activeFile = input; position = 0;metadataGeneration++;recordName=RecordName.Resolve(input,"","");
             duration = PreviewPlayer.GetDuration(ffmpeg, input);
             wave.LoadWaveform(ffmpeg, input, duration);
             if (queue.Items.Count > 0) { int idx = files.IndexOf(input); if (idx >= 0 && queue.SelectedIndex != idx) queue.SelectedIndex = idx; }
@@ -397,7 +397,7 @@ namespace PeakMp3Win7
                     (freq.Success ? "  •  " + freq.Groups[1].Value + " Hz" : "") +
                     (rate.Success ? "  •  " + rate.Groups[1].Value + " kb/s" : "");
                 if (!IsHandleCreated || IsDisposed) return;
-                try { BeginInvoke((MethodInvoker)delegate { if (input == activeFile&&generation==metadataGeneration){fileMeta.Text = info;recordName=IncomingName(input,parsed);RefreshVintage();} }); }
+                try { BeginInvoke((MethodInvoker)delegate { if (input == activeFile&&generation==metadataGeneration){fileMeta.Text = info;recordName=parsed;RefreshVintage();} }); }
                 catch (InvalidOperationException) { }
             });
             thread.IsBackground = true; thread.Start();
@@ -644,7 +644,7 @@ namespace PeakMp3Win7
         private void OnClosing(object sender, FormClosingEventArgs e)
         {
             if (worker.IsBusy) { e.Cancel = true; closingAfterCancel = true; CancelJob(); return; }
-            CancelAuto();CloseIncomingLeases();
+            CancelAuto();
             playbackTimer.Stop(); applyTimer.Stop(); wave.CancelLoad(); StopPlayback(false);
             playbackTimer.Dispose(); applyTimer.Dispose();skin.Dispose();
         }

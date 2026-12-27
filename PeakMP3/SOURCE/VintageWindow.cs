@@ -35,7 +35,7 @@ namespace PeakMp3Win7
         {
             if(vintage==null||vintage.IsDisposed)return;
             VintageState state=new VintageState();state.Language=prefs.Language;state.Density=CurrentDensity;state.Volume=previewVolume;
-            state.HasFile=activeFile!=null;state.FileName=activeFile==null?"":IncomingTitle(activeFile,Path.GetFileNameWithoutExtension(activeFile));
+            state.HasFile=activeFile!=null;state.FileName=activeFile==null?"":Path.GetFileNameWithoutExtension(activeFile);
             state.Metadata=fileMeta.Text;state.Status=LocalizeHeadline(status.Text);state.Headline=LocalizeHeadline(headline);state.AutoInfo=AutoCaption();state.TrackKey=activeFile??"";state.Requested=pendingPlay&&!autoBusy||player!=null&&player.IsPlaying&&!player.IsPaused;state.Transport=transportState;state.Vu=meter.DisplayDb;
             state.Position=position;state.Duration=duration;state.Wave=wave.PreviewPeaks;
             state.Playing=player!=null&&player.IsPlaying;state.Paused=player!=null&&player.IsPaused;

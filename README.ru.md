@@ -1,5 +1,5 @@
 <!-- ppk-readme:head:start -->
-<a href="https://popovantondev.github.io/PeakMP3/index-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/header-ru-dark.793e9e41.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/header-ru-light.cbe097d8.svg" width="880" alt="PeakMP3 — Аналоговый интерфейс, плотность звука, A/B и экспорт MP3 320. Windows 7 SP1 / 10 / 11 · x86 / x64, Предварительный выпуск 0.16.0"></picture></a>
+<a href="https://popovantondev.github.io/PeakMP3/index-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/header-ru-dark.ca789a96.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/header-ru-light.abba297b.svg" width="880" alt="PeakMP3 — Аналоговый интерфейс, плотность звука, A/B и экспорт MP3 320. Windows 7 SP1 / 10 / 11 · x86 / x64, Предварительный выпуск 0.16.1"></picture></a>
 <!-- ppk-readme:head:end -->
 
 # PeakMP3
@@ -8,7 +8,7 @@
 
 <!-- ppk-readme:body:start -->
 <p>
-<a href="https://github.com/popovantondev/AppE/releases/tag/v2.6.0"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-download-ru-dark.05e7c287.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-download-ru-light.d131b355.svg" width="120" alt="Скачать"></picture></a>
+<a href="https://github.com/popovantondev/PeakMP3/releases/tag/v0.16.1"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-download-ru-dark.05e7c287.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-download-ru-light.d131b355.svg" width="120" alt="Скачать"></picture></a>
 <a href="https://popovantondev.github.io/PeakMP3/index-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-website-ru-dark.06405aa4.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-website-ru-light.942513cc.svg" width="92" alt="Сайт"></picture></a>
 <a href="https://popovantondev.github.io/PeakMP3/Guide-ru.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-guide-ru-dark.5c7e4f88.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-guide-ru-light.eb1b8468.svg" width="161" alt="Руководство"></picture></a>
 <a href="https://popovantondev.github.io/PeakMP3/index-ru.html#demo"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-demo-ru-dark.17427da6.svg"><img src="https://raw.githubusercontent.com/popovantondev/PeakMP3/main/docs/readme/btn-demo-ru-light.66f5a364.svg" width="261" alt="Попробовать в браузере"></picture></a>
@@ -24,16 +24,14 @@
 Аналоговое управление звуком для Windows 7 SP1 x86 и более новых Windows. Плотность, сравнение A/B, перемотка по пластинке и сохранение MP3 320.
 
 <!-- public-release:start -->
-**PeakMP3 0.16.0 Preview**
+**PeakMP3 0.16.1 Preview**
 
-[Скачать общий установщик](https://github.com/popovantondev/AppE/releases/download/v2.6.0/AppE-PeakMP3-2.6.0-Preview-Setup.exe) · [Инструкция](https://popovantondev.github.io/PeakMP3/Guide-ru.html) · [Сайт](https://popovantondev.github.io/PeakMP3/index-ru.html)
+[Скачать установщик](https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-Setup.exe) · [Portable-ZIP](https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/PeakMP3-0.16.1-Portable.zip) · [Инструкция](https://popovantondev.github.io/PeakMP3/Guide-ru.html) · [Сайт](https://popovantondev.github.io/PeakMP3/index-ru.html)
 <!-- public-release:end -->
 
-Здесь находится самостоятельный проект PeakMP3 0.16.0.
+## Скачивание
 
-## Почему установщик лежит в выпуске AppE
-
-PeakMP3 и AppE ставятся одним общим установщиком. Он размещён в [выпуске AppE 2.6.0](https://github.com/popovantondev/AppE/releases/tag/v2.6.0), поэтому кнопка загрузки PeakMP3 ведёт туда же. Отдельного выпуска у PeakMP3 нет; опубликованные архивы не изменены.
+У PeakMP3 собственный установщик, другие программы не нужны. В [выпуске 0.16.1](https://github.com/popovantondev/PeakMP3/releases/tag/v0.16.1) лежат также portable-ZIP без установки, контрольные суммы и исходники FFmpeg.
 
 На сайте доступны три лицензированных фрагмента по 24 секунды с готовыми плотностями 0–10. Файлы посетителей в браузере не обрабатываются. Музыка — CC BY 4.0: [авторы и изменения](music/CREDITS.md).
 

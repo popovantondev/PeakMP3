@@ -28,3 +28,22 @@ jobs:
       - run: nuget install Microsoft.NETFramework.ReferenceAssemblies.net35 -Version 1.0.3 -OutputDirectory _build/references -NonInteractive
       - shell: powershell
         run: .\BUILD_PEAK.ps1 -ReferenceDirectory "_build/references/Microsoft.NETFramework.ReferenceAssemblies.net35.1.0.3/build/.NETFramework/v3.5"
+      - name: Build the setup and the portable ZIP
+        shell: powershell
+        run: |
+          $iscc = @("${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe", "$env:ProgramFiles\Inno Setup 6\ISCC.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (!$iscc) { choco install innosetup -y --no-progress; $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" }
+          .\tools\package.ps1 -Compiler $iscc
+      - name: Install, start and convert with the installed copy
+        shell: powershell
+        run: .\tools\smoke_test.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PeakMP3-packages
+          path: _build/dist/*
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: PeakMP3-smoke
+          path: _build/smoke/*
+          if-no-files-found: ignore

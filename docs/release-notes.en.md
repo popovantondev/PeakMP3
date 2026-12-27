@@ -1,21 +1,17 @@
-# PeakMP3 0.16.0 Preview
+# PeakMP3 0.16.1 Preview
 
 ## Changes
 
-This is the standalone PeakMP3 0.16.0 project. The shared installer remains in AppE 2.6.0; its archives are unchanged. The website has three licensed 24-second examples at prepared densities 0–10. It does not process visitors’ files. Music is CC BY 4.0; see [credits](../music/CREDITS.md).
+PeakMP3 now has its own setup and a portable ZIP: no other programs or browser extension are needed. Receiving files from the browser downloader has been removed; audio processing, interface and settings are unchanged. Settings of the previous version are kept.
 
 ## Compatibility
 
-Targets Windows 7 SP1 x86 with SSE2; .NET Framework 3.5 / CLR2 with CLR4 fallback. User reports Windows 7 and 11 working; Windows 10 was not separately tested. MP3 encoding may produce true peaks above 0 dBTP. Shared installer is hosted in AppE 2.6.0.
+Targets Windows 7 SP1 x86 with SSE2; .NET Framework 3.5 / CLR2 with CLR4 fallback. User reports version 0.16.0 working on Windows 7 and 11; 0.16.1 was tested automatically on Windows Server 2025 only. MP3 encoding may produce true peaks above 0 dBTP.
 
 ## Installation
 
-Install the shared package and open PeakMP3. Drop audio files, choose density and compare A/B. The extension is only needed for browser AAC handoff.
-
-## Limitations
-
-Targets Windows 7 SP1 x86 with SSE2; .NET Framework 3.5 / CLR2 with CLR4 fallback. User reports Windows 7 and 11 working; Windows 10 was not separately tested. MP3 encoding may produce true peaks above 0 dBTP. Shared installer is hosted in AppE 2.6.0.
+Install PeakMP3 or extract the portable ZIP. Drop audio files, choose density and compare A/B. If the combined package was installed before, PeakMP3 0.16.1 installs separately beside it. The old package can be removed in Windows Apps.
 
 ## Checksums
 
-[SHA256SUMS.txt](https://github.com/popovantondev/AppE/releases/download/v2.6.0/SHA256SUMS.txt) — shared release 2.6.0
+[SHA256SUMS.txt](https://github.com/popovantondev/PeakMP3/releases/download/v0.16.1/SHA256SUMS.txt)

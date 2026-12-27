@@ -1,7 +1,9 @@
 *.exe
 *.exe.config
 !PeakMP3/PeakMP3.exe.config
+!vendor/ffmpeg.exe
 *.zip
+.DS_Store
 __pycache__/
 *.pyc
 .test-artifacts/

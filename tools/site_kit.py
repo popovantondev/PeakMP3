@@ -15,8 +15,8 @@ LANDING = {'ru': 'index-ru.html', 'de': 'index.html', 'en': 'index-en.html'}
 CATALOG = {'ru': PROFILE + 'index-ru.html', 'de': PROFILE + 'index.html', 'en': PROFILE + 'index-en.html'}
 RELEASE = json.loads((R / 'public-release.json').read_text(encoding='utf-8'))
 STACK = 'C# · .NET'  # catalog_stacks['PeakMP3'] in the profile
-SETUP = 'AppE-PeakMP3-2.6.0-Preview-Setup.exe'
-SITE_REV = '2026.11.16-mobile2'  # ?v= of website/*.css and demo.js: raise it when they change, or browsers keep the old copy
+SETUP = 'PeakMP3-' + RELEASE['version'] + '-Setup.exe'
+SITE_REV = '2026.12.27-standalone'  # ?v= of website/*.css and demo.js: raise it when they change, or browsers keep the old copy
 
 
 def kit_version():
@@ -40,13 +40,11 @@ TEXT = {
             t_hash='Сверить SHA-256 с файлом SHA256SUMS.txt из выпуска', t_setup='Установка в профиль пользователя, без прав администратора',
             t_start='Запустить PeakMP3 с рабочего стола, перетащить аудиофайлы',
             features=['Плотность 0–10', 'Сравнение A/B', 'Волна и пластинка', 'Очередь файлов', 'Калибровка VU', 'MP3 320', 'AAC · WAV · FLAC', 'Windows 7 SP1'],
-            checks=['GitHub Actions: сборка сайта, проверка страниц и сборка для Windows при каждой отправке',
+            checks=['GitHub Actions: сборка сайта, проверка страниц, сборка для Windows, пробная установка и запуск при каждой отправке',
                     '33 музыкальных примера с контрольными суммами SHA-256 (music/SHA256SUMS.txt)',
-                    'Контрольные суммы SHA-256 общего установщика в выпуске (SHA256SUMS.txt)',
+                    'Контрольные суммы SHA-256 установщика и portable-ZIP в выпуске (SHA256SUMS.txt)',
                     'Музыка под CC BY 4.0 с указанием авторов (music/CREDITS.md)',
-                    'Windows 7 и 11 подтверждены пользователем; Windows 10 отдельно не проверялась'],
-            installer='Установщик лежит в выпуске AppE: обе программы ставятся вместе, отдельного выпуска у PeakMP3 нет.',
-            installer_link='Выпуск AppE 2.6.0',
+                    '0.16.0 проверена пользователем на Windows 7 и 11; 0.16.1 — автоматически на Windows Server'],
             description='Плотность звука, сравнение A/B и сохранение MP3 320 для Windows. Аналоговое управление, как на приборе.',
             title_home='PeakMP3 — плотность звука, сравнение A/B, MP3 320', title_guide='PeakMP3 — Руководство',
             redirect_title='PeakMP3 — переход на немецкую страницу', redirect_text='Перейти на немецкую страницу'),
@@ -62,13 +60,11 @@ TEXT = {
             t_hash='SHA-256 mit SHA256SUMS.txt aus dem Release vergleichen', t_setup='Installation im Benutzerprofil, ohne Administratorrechte',
             t_start='PeakMP3 vom Desktop starten, Audiodateien hineinziehen',
             features=['Dichte 0–10', 'A/B-Vergleich', 'Wellenform & Schallplatte', 'Warteschlange', 'VU-Kalibrierung', 'MP3 320', 'AAC · WAV · FLAC', 'Windows 7 SP1'],
-            checks=['GitHub Actions: Website-Build, Seitenprüfung und Windows-Build bei jedem Push',
+            checks=['GitHub Actions: Website-Build, Seitenprüfung, Windows-Build, Probeinstallation und Start bei jedem Push',
                     '33 Hörbeispiele mit SHA-256-Prüfsummen (music/SHA256SUMS.txt)',
-                    'SHA-256-Prüfsummen für das gemeinsame Setup im Release (SHA256SUMS.txt)',
+                    'SHA-256-Prüfsummen für Setup und Portable-ZIP im Release (SHA256SUMS.txt)',
                     'Musik unter CC BY 4.0 mit Nachweis (music/CREDITS.md)',
-                    'Windows 7 und 11 vom Anwender bestätigt; Windows 10 nicht separat geprüft'],
-            installer='Das Setup liegt im Release von AppE: Beide Programme werden gemeinsam installiert, ein eigenes PeakMP3-Release gibt es nicht.',
-            installer_link='Release AppE 2.6.0',
+                    '0.16.0 vom Anwender unter Windows 7 und 11 bestätigt; 0.16.1 automatisch unter Windows Server geprüft'],
             description='Dichte einstellen, A/B vergleichen und MP3 320 speichern, unter Windows. Analoge Bedienung wie am Gerät.',
             title_home='PeakMP3 — Dichte einstellen, A/B vergleichen, MP3 320 speichern', title_guide='PeakMP3 — Anleitung',
             redirect_title='PeakMP3 – Weiterleitung zur deutschen Seite', redirect_text='Weiter zur deutschen Seite'),
@@ -84,13 +80,11 @@ TEXT = {
             t_hash='Compare SHA-256 with SHA256SUMS.txt from the release', t_setup='Installs into your user profile, no administrator rights',
             t_start='Open PeakMP3 from the desktop and drop audio files',
             features=['Density 0–10', 'A/B comparison', 'Waveform & record', 'File queue', 'VU calibration', 'MP3 320', 'AAC · WAV · FLAC', 'Windows 7 SP1'],
-            checks=['GitHub Actions: website build, page checks and a Windows build on every push',
+            checks=['GitHub Actions: website build, page checks, a Windows build, a trial installation and start on every push',
                     '33 listening examples with SHA-256 checksums (music/SHA256SUMS.txt)',
-                    'SHA-256 checksums for the shared installer in the release (SHA256SUMS.txt)',
+                    'SHA-256 checksums for the setup and the portable ZIP in the release (SHA256SUMS.txt)',
                     'Music under CC BY 4.0 with attribution (music/CREDITS.md)',
-                    'Windows 7 and 11 confirmed by the user; Windows 10 not tested separately'],
-            installer='The installer is hosted in the AppE release: both programs install together, and PeakMP3 has no release of its own.',
-            installer_link='AppE 2.6.0 release',
+                    '0.16.0 confirmed by the user on Windows 7 and 11; 0.16.1 checked automatically on Windows Server'],
             description='Set the density, compare A/B and save MP3 320 on Windows. Analog controls, like a real unit.',
             title_home='PeakMP3 — set the density, compare A/B, save MP3 320', title_guide='PeakMP3 — User guide',
             redirect_title='PeakMP3 – redirect to the German page', redirect_text='Continue to the German page')}
@@ -99,7 +93,7 @@ TEXT = {
 def head(lang, title, description, extra_scripts=''):
     v = kit_version()
     return ('<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<meta name="description" content="' + e(description) + '"><meta name="application-version" content="0.16.0">'
+            '<meta name="description" content="' + e(description) + '"><meta name="application-version" content="' + RELEASE['version'] + '">'
             '<title>' + e(title) + '</title><link rel="icon" href="assets/site/peakmp3.svg">'
             '<script src="assets/kit/kit-theme.js"></script>'
             '<link rel="stylesheet" href="assets/kit/kit.css?v=' + v + '">'
@@ -147,11 +141,6 @@ def pill(lang):
 def source_button(lang):
     return ('<a class="button ppk-btn ppk-btn-gh" href="%s">%s <span class="ppk-chip"><i class="ppk-dot"></i>%s</span></a>' % (
         e(RELEASE['source_url']), TEXT[lang]['source'], e(STACK)))
-
-
-def installer_note(lang):
-    t = TEXT[lang]
-    return '<p class="installer-note">%s <a href="%s">%s</a></p>' % (e(t['installer']), e(RELEASE['release_url']), e(t['installer_link']))
 
 
 def bento(lang):
